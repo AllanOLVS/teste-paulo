@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScaleMarketing - Domine o Jogo do ROI</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body class="bg-[#050505] text-white overflow-x-hidden selection:bg-emerald-500 selection:text-white">
+
+    <div class="fixed inset-0 z-0 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-[600px] h-[600px] bg-emerald-900/10 rounded-full blur-[120px]"></div>
+        <div class="absolute top-[40%] right-[-5%] w-[500px] h-[500px] bg-emerald-600/5 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-[-10%] left-[20%] w-[600px] h-[600px] bg-slate-800/20 rounded-full blur-[120px]"></div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2 font-bold text-2xl tracking-tight cursor-pointer">
+                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
+                    <i data-lucide="trending-up" class="text-white w-5 h-5"></i>
+                </div>
+                <span>Scale<span class="text-emerald-500">Marketing</span></span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#metodo" class="text-slate-400 hover:text-white transition-colors text-sm font-medium">O Método</a>
+                <a href="#resultados" class="text-slate-400 hover:text-white transition-colors text-sm font-medium">Resultados</a>
+                <a href="#garantia" class="text-slate-400 hover:text-white transition-colors text-sm font-medium">Garantia</a>
+                <button class="bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg shadow-emerald-500/20 transition-all transform hover:scale-105 border border-emerald-400/20">
+                    QUERO ACESSAR AGORA
+                </button>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#0a0a0a] border-b border-white/10 p-6 flex flex-col gap-4 shadow-2xl">
+            <a href="#metodo" class="mobile-link text-slate-300 hover:text-white py-2">O Método</a>
+            <a href="#resultados" class="mobile-link text-slate-300 hover:text-white py-2">Resultados</a>
+            <button class="w-full bg-emerald-600 py-3 rounded-lg text-white font-bold uppercase tracking-wide">Quero Acessar Agora</button>
+        </div>
+    </nav>
+
+    <section class="relative z-10 pt-32 pb-20 lg:pt-48 lg:pb-32">
+        <div class="container mx-auto px-6 text-center">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-900/20 border border-emerald-500/20 mb-8 animate-fade-in-up">
+                <span class="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest">Método Validado 2024</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-8 text-white max-w-5xl mx-auto">
+                Pare de Queimar Dinheiro em Anúncios. <br class="hidden md:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">Domine o Jogo do ROI.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed font-light">
+                Descubra a estrutura exata de campanhas que gerou mais de 7 dígitos nos últimos 6 meses. Sem hacks, apenas estratégia pura.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
+                <button class="w-full sm:w-auto px-8 py-5 bg-gradient-to-b from-emerald-500 to-emerald-700 hover:from-emerald-400 hover:to-emerald-600 text-white rounded-xl font-bold text-lg transition-all shadow-[0_0_30px_rgba(16,185,129,0.4)] flex items-center justify-center gap-3 group border-t border-emerald-400/30">
+                    LIBERAR MEU ACESSO AGORA
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto mt-8 perspective-1000">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent z-20 pointer-events-none"></div>
+                
+                <div class="rounded-xl border border-white/10 bg-[#0F0F0F] p-2 shadow-2xl relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-emerald-500/5 to-transparent opacity-50"></div>
+                    
+                    <div class="rounded-lg overflow-hidden bg-[#0a0a0a] border border-white/5 aspect-[16/9] flex flex-col relative">
+                        
+                        <div class="h-14 border-b border-white/5 flex items-center px-6 justify-between bg-[#0f0f0f]">
+                            <div class="flex gap-4 items-center">
+                                <div class="w-3 h-3 rounded-full bg-red-500/20 border border-red-500/50"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500/20 border border-yellow-500/50"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-500/20 border border-emerald-500/50"></div>
+                            </div>
+                            <div class="text-xs text-slate-500 font-mono">Ads Manager Pro • Visão Geral</div>
+                        </div>
+
+                        <div class="flex-1 p-6 md:p-10 flex flex-col">
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                                <div class="bg-white/[0.02] p-4 rounded-lg border border-white/5">
+                                    <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">Investimento</div>
+                                    <div class="text-xl md:text-2xl font-bold text-slate-300">R$ 12.450</div>
+                                </div>
+                                <div class="bg-white/[0.02] p-4 rounded-lg border border-white/5">
+                                    <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">Receita</div>
+                                    <div class="text-xl md:text-2xl font-bold text-emerald-400">R$ 98.240</div>
+                                </div>
+                                <div class="bg-white/[0.02] p-4 rounded-lg border border-white/5">
+                                    <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">ROAS</div>
+                                    <div class="text-xl md:text-2xl font-bold text-emerald-400">7.89x</div>
+                                </div>
+                                <div class="bg-white/[0.02] p-4 rounded-lg border border-white/5">
+                                    <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">Custo/Lead</div>
+                                    <div class="text-xl md:text-2xl font-bold text-blue-400">R$ 2,15</div>
+                                </div>
+                            </div>
+
+                            <div class="flex-1 relative border-t border-l border-white/5 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:20px_20px]">
+                                <div class="absolute bottom-0 left-0 right-0 top-10 flex items-end px-2 pb-2 gap-1 md:gap-3" id="chart-bars">
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 30%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 45%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 40%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 50%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 65%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 55%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 70%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 85%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 80%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 95%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 90%"></div></div>
+                                    <div class="flex-1 flex flex-col justify-end group/bar"><div class="w-full bg-gradient-to-t from-emerald-900/40 to-emerald-500/60 rounded-t-sm hover:from-emerald-800 hover:to-emerald-400 transition-all duration-300 relative" style="height: 100%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-[#0a0a0a]">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4 text-white">Por que 90% dos gestores e donos de negócio falham?</h2>
+                <p class="text-slate-400">O mercado mudou. O que funcionava em 2023 parou de funcionar hoje.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl hover:border-red-500/30 transition-colors">
+                    <div class="bg-red-500/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="trending-up" class="rotate-180 text-red-500 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-200">CPA nas Alturas</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Seu custo por aquisição sobe todos os dias e o lucro desaparece.</p>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl hover:border-red-500/30 transition-colors">
+                    <div class="bg-red-500/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="lock" class="text-red-500 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-200">Bloqueios Constantes</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Perder contas de anúncio sem saber o motivo exato.</p>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl hover:border-red-500/30 transition-colors">
+                    <div class="bg-red-500/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="x" class="text-red-500 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-200">Criativos Saturados</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Seus anúncios não chamam mais atenção no feed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodo" class="py-24 relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 w-[500px] h-[500px] bg-emerald-900/10 rounded-full blur-[120px] -translate-y-1/2"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+                        A Estrutura de <br/><span class="text-emerald-500">Escala Infinita</span>
+                    </h2>
+                    <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                        Não é sorte. É um processo previsível de 3 etapas que usamos para escalar qualquer operação de tráfego pago.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg">1</div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Fase 1: Mineração de Ouro</h4>
+                                <p class="text-slate-500 text-sm mt-1">Como encontrar públicos inexplorados que os concorrentes ignoram.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg">2</div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Fase 2: O Criativo Impossível de Ignorar</h4>
+                                <p class="text-slate-500 text-sm mt-1">Scripts e templates visuais que triplicam o CTR.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg">3</div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Fase 3: Escala Horizontal</h4>
+                                <p class="text-slate-500 text-sm mt-1">Aumente o orçamento sem explodir o CPA.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <button class="text-emerald-400 font-bold border-b border-emerald-500/30 pb-1 hover:text-emerald-300 transition-colors flex items-center gap-2">
+                            Ver Conteúdo Programático Completo <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                   <div class="grid grid-cols-2 gap-4">
+                      <div class="space-y-4 mt-8">
+                         <div class="bg-[#111] p-6 rounded-2xl border border-white/5 shadow-2xl">
+                            <i data-lucide="target" class="text-emerald-500 mb-4 w-8 h-8"></i>
+                            <div class="text-3xl font-bold text-white mb-1">+45%</div>
+                            <div class="text-xs text-slate-500 uppercase">Taxa de Conversão</div>
+                         </div>
+                         <div class="bg-[#111] p-6 rounded-2xl border border-white/5 shadow-2xl opacity-70">
+                            <i data-lucide="users" class="text-blue-500 mb-4 w-8 h-8"></i>
+                            <div class="text-3xl font-bold text-white mb-1">12k</div>
+                            <div class="text-xs text-slate-500 uppercase">Novos Leads</div>
+                         </div>
+                      </div>
+                      <div class="space-y-4">
+                         <div class="bg-[#111] p-6 rounded-2xl border border-white/5 shadow-2xl opacity-70">
+                            <i data-lucide="dollar-sign" class="text-yellow-500 mb-4 w-8 h-8"></i>
+                            <div class="text-3xl font-bold text-white mb-1">-30%</div>
+                            <div class="text-xs text-slate-500 uppercase">Custo Por Lead</div>
+                         </div>
+                         <div class="bg-[#111] p-6 rounded-2xl border border-white/5 shadow-2xl">
+                            <i data-lucide="bar-chart" class="text-purple-500 mb-4 w-8 h-8"></i>
+                            <div class="text-3xl font-bold text-white mb-1">8.5x</div>
+                            <div class="text-xs text-slate-500 uppercase">Retorno Médio</div>
+                         </div>
+                      </div>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resultados" class="py-24 bg-white/[0.02] border-y border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Resultados Reais de Alunos</h2>
+                <p class="text-slate-400">Não acredite apenas na nossa palavra.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-[#0a0a0a] border border-white/5 p-8 rounded-2xl relative group hover:border-emerald-500/30 transition-all">
+                    <div class="flex gap-1 mb-4 text-emerald-500">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 mb-6 italic text-sm leading-relaxed">"Eu estava travado nos 5k mensais. Apliquei a fase de escala horizontal e bati 45k em 30 dias."</p>
+                    <div class="border-t border-white/5 pt-4 flex items-center justify-between">
+                        <div><h4 class="font-bold text-white text-sm">Ricardo M.</h4></div>
+                        <div class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">R$ 45.000/mês</div>
+                    </div>
+                </div>
+                <div class="bg-[#0a0a0a] border border-white/5 p-8 rounded-2xl relative group hover:border-emerald-500/30 transition-all">
+                    <div class="flex gap-1 mb-4 text-emerald-500">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 mb-6 italic text-sm leading-relaxed">"O módulo de criativos mudou meu jogo. Meus anúncios pararam de saturar e o ROI dobrou."</p>
+                    <div class="border-t border-white/5 pt-4 flex items-center justify-between">
+                        <div><h4 class="font-bold text-white text-sm">Juliana S.</h4></div>
+                        <div class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">R$ 120.000/mês</div>
+                    </div>
+                </div>
+                <div class="bg-[#0a0a0a] border border-white/5 p-8 rounded-2xl relative group hover:border-emerald-500/30 transition-all">
+                    <div class="flex gap-1 mb-4 text-emerald-500">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 mb-6 italic text-sm leading-relaxed">"Simples, direto ao ponto e sem enrolação. O melhor investimento que fiz pro meu negócio."</p>
+                    <div class="border-t border-white/5 pt-4 flex items-center justify-between">
+                        <div><h4 class="font-bold text-white text-sm">Pedro H.</h4></div>
+                        <div class="bg-emerald-500/10 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold border border-emerald-500/20">R$ 15.000/semana</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-gradient-to-b from-[#151515] to-[#0a0a0a] border border-emerald-500/30 rounded-3xl p-8 md:p-12 text-center relative overflow-hidden shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+                
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 bg-emerald-600 text-white text-xs font-bold px-4 py-1 rounded-b-lg uppercase tracking-wider">
+                    Oferta por Tempo Limitado
+                </div>
+
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 mt-4">Acesso Vitalício</h2>
+                <p class="text-slate-400 mb-8">Tudo o que você precisa para escalar suas campanhas hoje.</p>
+
+                <div class="flex justify-center items-end gap-2 mb-8">
+                    <span class="text-slate-500 text-lg line-through mb-2">R$ 997</span>
+                    <span class="text-6xl font-bold text-white">R$ 297</span>
+                    <span class="text-slate-500 text-lg mb-2">/único</span>
+                </div>
+
+                <ul class="text-left max-w-sm mx-auto space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Curso Completo ScaleMarketing (40+ aulas)</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Bônus 1: Pack de 100 Templates de Criativos</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Bônus 2: Comunidade de Networking VIP</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Bônus 3: Planilha de Gestão de ROI</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Certificado de Conclusão</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-300 text-sm">
+                        <i data-lucide="check-circle" class="text-emerald-500 w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                        <span>Acesso Vitalício + Atualizações</span>
+                    </li>
+                </ul>
+
+                <button class="w-full md:w-auto px-12 py-5 bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xl rounded-xl transition-all shadow-[0_0_20px_rgba(16,185,129,0.4)] transform hover:scale-105 mb-4">
+                    GARANTIR MINHA VAGA AGORA
+                </button>
+                
+                <p class="text-xs text-slate-500 flex justify-center items-center gap-2">
+                    <i data-lucide="lock" class="w-3 h-3"></i> Pagamento 100% Seguro. Acesso imediato via e-mail.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="garantia" class="py-16 bg-[#080808]">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-center gap-8 max-w-3xl">
+            <div class="w-32 h-32 flex-shrink-0 bg-white/5 rounded-full flex items-center justify-center border border-emerald-500/20">
+                <i data-lucide="shield" class="text-emerald-500 w-12 h-12"></i>
+            </div>
+            <div class="text-center md:text-left">
+                <h3 class="text-2xl font-bold mb-2 text-white">Garantia Incondicional de 7 Dias</h3>
+                <p class="text-slate-400">
+                    Entre, assista às aulas e aplique. Se você achar que não valeu cada centavo, nós devolvemos 100% do seu dinheiro. Sem perguntas.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-white/10 pt-12 pb-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center gap-2 font-bold text-xl mb-6">
+                <div class="w-6 h-6 bg-emerald-600 rounded flex items-center justify-center">
+                    <i data-lucide="trending-up" class="text-white w-3 h-3"></i>
+                </div>
+                <span>Scale<span class="text-emerald-500">Marketing</span></span>
+            </div>
+            <p class="text-slate-600 text-sm mb-8 max-w-md mx-auto">
+                Este site não faz parte do site do Facebook ou Facebook Inc. Além disso, este site NÃO é endossado pelo Facebook de nenhuma maneira.
+            </p>
+            <div class="text-slate-700 text-xs">
+                &copy; 2024 ScaleMarketing Education. Todos os direitos reservados. <br/>
+                <a href="#" class="underline hover:text-slate-500">Termos de Uso</a> • <a href="#" class="underline hover:text-slate-500">Políticas de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    
+    <script src="script/script.js"></script>
+
+</body>
+</html>
